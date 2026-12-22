@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Forget Reply entry: writes the one-line excuse to /output/entry.txt."""
+"""Forget Reply entry: writes the phantom-reply excuse to /output/entry.txt."""
 
 import os
 
